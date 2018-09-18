@@ -11,16 +11,17 @@ source: https://en.wikipedia.org/wiki/Raspberry_Pi
 - CSI はRaspiカメラ接続専用のコネクタ
   - CSI が付いていないRaspi Zero(Rev 1.2)はUSBカメラのみ接続が可能
 
-| Raspberry Pi Model  | Price($) | SoC       | ARM | RAM(MB) | WiFi | CSI | 待機電力(mA) | 電源(A) |
-|---------------------|----------|-----------|-----|---------|------|-----|--------------|---------|
-| 1 Model A/A+/B/B+   | 20/25/35 | BCM2835   | v6  | 256/512 |      | :o: | 200-330      | 0.7-1.8 |
-| 2 Model B           | 25       | BCM2836   | v7  | 1024    |      | :o: | 350          | 1.8     |
-| 2 Model B Rev 1.2+  | 35       | BCM2837   | v8  | 1024    |      | :o: | 350          | 2.5     |
-| 3 Model B           | 35       | BCM2837   | v8  | 1024    | :o:  | :o: | 400          | 2.5     |
-| 3 Model B+          | 35       | BCM2837B0 | v8  | 1024    | :o:  | :o: | 460          | 2.5     |
-| Zero (Rev 1.2)      | 5        | BCM2835   | v6  | 512     | :o:  |     | 100-150      | 1.2     |
-| Zero (Rev 1.3)      | 5        | BCM2835   | v6  | 512     | :o:  | :o: | 100-150      | 1.2     |
-| Zero W/WH           | 10/14    | BCM2835   | v6  | 512     | :o:  | :o: | 100-150      | 1.2     |
+| Raspberry Pi Model  | Price   | SoC       | ARM | RAM    | WiFi | CSI | 待機電力  | 電源     |
+|---------------------|---------|-----------|-----|--------|------|-----|-----------|----------|
+| 1 Model A/A+        | $20-25  | BCM2835   | v6  | 256MB  |      | :o: | 200-330mA | 0.7-1.8A |
+| 1 Model B/B+        | $35     | BCM2835   | v6  | 512MB  |      | :o: | 200-330mA | 0.7-1.8A |
+| 2 Model B           | $35     | BCM2836   | v7  | 1024MB |      | :o: | 350mA     | 1.8A     |
+| 2 Model B Rev 1.2+  | $35     | BCM2837   | v8  | 1024MB |      | :o: | 350mA     | 2.5A     |
+| 3 Model B           | $35     | BCM2837   | v8  | 1024MB | :o:  | :o: | 400mA     | 2.5A     |
+| 3 Model B+          | $35     | BCM2837B0 | v8  | 1024MB | :o:  | :o: | 460mA     | 2.5A     |
+| Zero (Rev 1.2)      | $5      | BCM2835   | v6  | 512MB  | :o:  |     | 100-150mA | 1.2A     |
+| Zero (Rev 1.3)      | $5      | BCM2835   | v6  | 512MB  | :o:  | :o: | 100-150mA | 1.2A     |
+| Zero W/WH           | $10/14  | BCM2835   | v6  | 512MB  | :o:  | :o: | 100-150mA | 1.2A     |
 
 ## Video resolutions
 
