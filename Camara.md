@@ -11,7 +11,7 @@ RasPi の基盤にはカメラと接続する専用のI/Fが備わっており�
 RasPi公式からリリースされているカメラモジュールは純正カメラモジュールと呼ばれています。
 公式以外からリリースされている非純正のカメラモジュールも多数存在します。
 
-純正カメラモジュールには第一世代(Rev1)と第二世代(Rev2)があり、2018現在は第二世代品が最新となっています。
+純正カメラモジュールには第一世代(Rev1)と第二世代(Rev2)があり、2018年現在は第二世代品が latest となっています。
 
 - 第一世代カメラモジュール
   - 2010/02 発売
@@ -31,6 +31,15 @@ RasPi公式からリリースされているカメラモジュールは純正カ
   - Still Picture Resolution: ??? x ??? pixel, 808万画素
   - [Spec sheet](https://www.sony-semicon.co.jp/products_en/IS/sensor1/img/products/ProductBrief_IMX219PQ_20160425.pdf)
 
+## CSI Cable
+
+カメラモジュールとRaspiとの接続はCSI ケーブルで行います。
+> Raspberry Pi Zero は専用のケーブルが必要です。
+
+標準でついてくるCSIケーブルは短く取り回しが難しいため、必要に応じて[延長ケーブル](https://amzn.to/2zwNK38)を用意します。
+
+HDMI ケーブルを使用して、最大5M程度まで距離を延長するエクステンダーも存在します
+> https://www.amazon.co.jp/Raspberry-HDMI%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB-%E6%8B%A1%E5%BC%B5%E3%82%BB%E3%83%83%E3%83%88-Camera-Extension/dp/B00XTAJU0E/ref=sr_1_23?s=electronics&ie=UTF8&qid=1538002037&sr=1-23&keywords=Raspberry+Pi+%E3%82%AB%E3%83%A1%E3%83%A9
 
 ## 専用カメラモジュールの設定
 
