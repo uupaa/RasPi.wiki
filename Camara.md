@@ -34,12 +34,12 @@ RasPi公式からリリースされているカメラモジュールは純正カ
 ## CSI Cable
 
 カメラモジュールとRaspiとの接続はCSI ケーブルで行います。
-> Raspberry Pi Zero は専用のケーブルが必要です。
+> Raspberry Pi Zero は Raspberry Pi 1/2/3 とは CSI コネクタの形状が異なります(小さいコネクタになっています)。
+> カメラモジュールは使い回しが可能ですが、Zero 用にはより細い[CSIケーブル](https://amzn.to/2NFSBrk)が必要です。
 
 標準でついてくるCSIケーブルは短く取り回しが難しいため、必要に応じて[延長ケーブル](https://amzn.to/2zwNK38)を用意します。
 
-HDMI ケーブルを使用して、最大5M程度まで距離を延長するエクステンダーも存在します
-> https://www.amazon.co.jp/Raspberry-HDMI%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB-%E6%8B%A1%E5%BC%B5%E3%82%BB%E3%83%83%E3%83%88-Camera-Extension/dp/B00XTAJU0E/ref=sr_1_23?s=electronics&ie=UTF8&qid=1538002037&sr=1-23&keywords=Raspberry+Pi+%E3%82%AB%E3%83%A1%E3%83%A9
+HDMI ケーブルを使用して、最大5M程度まで距離を延長する[HDMIエクステンダー](https://amzn.to/2NF47TT)も存在します。
 
 ## 専用カメラモジュールの設定
 
