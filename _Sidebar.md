@@ -4,3 +4,4 @@
 - [Camera](Camara)
 - [CV](CV)
   - [Movidius](Movidius)
+- [Config](Config)
