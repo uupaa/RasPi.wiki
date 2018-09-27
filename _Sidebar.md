@@ -5,5 +5,6 @@
 - [CV](CV)
   - [Movidius](Movidius)
 - [Config](Config)
-  - [Network boot, PiServer](Config#network-boot)
-  - [USB boot](Config#usb-boot)
+  - Boot
+    - [Network boot, PiServer](Config#network-boot)
+    - [USB boot](Config#usb-boot)
